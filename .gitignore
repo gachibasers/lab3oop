@@ -1,0 +1,32 @@
+# Build output
+/build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+/*.exe
+/*.out
+/*.obj
+*.o
+*.obj
+
+# IDE files
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Extra files in workspace root
+6a44c352bd/
+lab3_push/
+lab_clean/
+lab_push/
+labsem4/
+bin/
+Code.VisualElementsManifest.xml
+unins000.dat
+unins000.msg
+
+# OS files
+Thumbs.db
+.DS_Store

@@ -1,0 +1,21 @@
+Task A — Parallel Matrix Multiplication
+========================================
+
+Matrix Size     : 256 x 256
+Threads Used    : 4
+Sequential Time : 145.32 ms
+Parallel Time   : 48.71 ms
+Speedup         : 2.98x
+
+Matrix Size     : 512 x 512
+Threads Used    : 4
+Sequential Time : 1147.56 ms
+Parallel Time   : 381.24 ms
+Speedup         : 3.01x
+
+Task B — Order Processing System
+===================================
+
+Total Orders    : 10
+Workers         : 4
+All orders processed successfully.
